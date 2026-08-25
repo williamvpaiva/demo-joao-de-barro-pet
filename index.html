@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João de Barro Pet Shop | Tosa e Banho Valparaíso de Goiás</title>
+  <meta name="description" content="João de Barro Pet Shop em Valparaíso de Goiás. Tradição de mais de 30 anos em banho, tosa e cuidado animal. Etapa D, Valparaíso I.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#9B59B6;--secondary:#8E44AD;--accent:#F1C40F;--dark:#0C080F;--card:rgba(155,89,182,.06);--border:rgba(155,89,182,.18);--muted:#9988BB}
+    *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+    body{font-family:'Poppins',sans-serif;background:var(--dark);color:#EEE8F8;overflow-x:hidden}
+    nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(12,8,15,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:1.3rem;font-weight:800;color:var(--primary)}
+    .nav-links{display:flex;gap:1.5rem;list-style:none}
+    .nav-links a{color:#EEE8F8;text-decoration:none;font-weight:500;font-size:.9rem;transition:color .3s}
+    .nav-links a:hover{color:var(--primary)}
+    .nav-cta{background:var(--primary);color:#fff!important;padding:.45rem 1.2rem;border-radius:50px;font-weight:700!important}
+    .hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;padding:7rem 4rem 4rem;background:linear-gradient(135deg,#0C080F 0%,#1A0F2E 60%,#0F0820 100%);position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1556227702-d1e4e7b5c232?w=1400&q=80') center/cover;opacity:.06}
+    .glow-purple{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(155,89,182,.2) 0%,transparent 70%);top:-200px;right:-200px;animation:pulse 5s ease-in-out infinite}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+    .hero-content{position:relative;z-index:1}
+    .badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(155,89,182,.12);border:1px solid rgba(155,89,182,.25);padding:.35rem .9rem;border-radius:50px;font-size:.8rem;color:var(--primary);margin-bottom:1.2rem}
+    h1{font-size:3rem;font-weight:900;line-height:1.1;margin-bottom:1.2rem}
+    .highlight{background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero p{font-size:1rem;color:var(--muted);line-height:1.8;margin-bottom:2rem}
+    .btns{display:flex;gap:1rem;flex-wrap:wrap}
+    .btn-p{display:inline-flex;align-items:center;gap:.4rem;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:.9rem 1.8rem;border-radius:50px;text-decoration:none;font-weight:700;box-shadow:0 10px 30px rgba(155,89,182,.35);transition:transform .3s}
+    .btn-p:hover{transform:translateY(-3px)}
+    .btn-s{border:2px solid var(--border);color:#EEE8F8;padding:.9rem 1.8rem;border-radius:50px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:.4rem;transition:border-color .3s}
+    .btn-s:hover{border-color:var(--primary)}
+    .stats{display:flex;gap:2rem;margin-top:2.5rem;flex-wrap:wrap}
+    .stat-n{font-size:1.8rem;font-weight:800;color:var(--primary)}
+    .stat-l{font-size:.72rem;color:var(--muted)}
+    .hero-img{position:relative;z-index:1}
+    .hero-img img{width:100%;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+    .heritage-badge{position:absolute;top:-1rem;right:1rem;background:linear-gradient(135deg,var(--primary),var(--secondary));border-radius:14px;padding:.7rem 1.1rem;text-align:center}
+    .heritage-badge .num{font-size:1.6rem;font-weight:900;color:#fff}
+    .heritage-badge .txt{font-size:.7rem;color:rgba(255,255,255,.85)}
+    section{padding:5rem 2rem}
+    .container{max-width:1200px;margin:0 auto}
+    .sec-header{text-align:center;margin-bottom:3rem}
+    .sec-tag{display:inline-block;background:rgba(155,89,182,.08);border:1px solid rgba(155,89,182,.18);color:var(--primary);padding:.25rem .8rem;border-radius:50px;font-size:.78rem;font-weight:600;margin-bottom:.8rem}
+    .sec-header h2{font-size:2.2rem;font-weight:800}
+    .sec-header p{color:var(--muted);margin-top:.6rem}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:2rem;text-align:center;transition:transform .3s,box-shadow .3s,border-color .3s}
+    .card:hover{transform:translateY(-8px);border-color:rgba(155,89,182,.4);box-shadow:0 20px 50px rgba(155,89,182,.12)}
+    .card-icon{font-size:2.8rem;margin-bottom:.8rem}
+    .card h3{font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
+    .card p{color:var(--muted);font-size:.88rem;line-height:1.6}
+    .price-tag{display:inline-block;margin-top:.8rem;background:rgba(155,89,182,.1);color:var(--primary);padding:.25rem .7rem;border-radius:50px;font-size:.82rem;font-weight:600}
+    .stars{color:var(--accent);font-size:1rem}
+    .about-img img{width:100%;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+    .about-text h2{font-size:2rem;font-weight:800;margin-bottom:1.2rem}
+    .about-text p{color:var(--muted);line-height:1.8;margin-bottom:1rem}
+    .feat-list{display:flex;flex-direction:column;gap:.7rem;margin-top:1.2rem}
+    .feat{display:flex;align-items:center;gap:.7rem;color:var(--muted);font-size:.9rem}
+    .feat-dot{width:24px;height:24px;background:rgba(155,89,182,.12);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.8rem}
+    .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .test-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:1.6rem}
+    .test-text{color:var(--muted);font-style:italic;line-height:1.7;margin:.5rem 0 1rem;font-size:.9rem}
+    .test-author{display:flex;align-items:center;gap:.7rem}
+    .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;color:#fff}
+    .av-name{font-weight:600;font-size:.88rem}
+    .av-pet{font-size:.76rem;color:var(--muted)}
+    .cta-box{background:linear-gradient(135deg,var(--primary),var(--secondary));border-radius:28px;padding:3.5rem 2.5rem;text-align:center}
+    .cta-box h2{font-size:2rem;font-weight:800;color:#fff;margin-bottom:.8rem}
+    .cta-box p{color:rgba(255,255,255,.9);margin-bottom:1.8rem}
+    .btn-w{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:var(--secondary);padding:.9rem 2.2rem;border-radius:50px;text-decoration:none;font-weight:700;transition:transform .3s}
+    .btn-w:hover{transform:translateY(-3px)}
+    footer{background:#120B1A;border-top:1px solid var(--border);padding:3rem 2rem 1.5rem}
+    .f-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;max-width:1200px;margin:0 auto}
+    .f-brand p{color:var(--muted);margin-top:.7rem;font-size:.88rem;line-height:1.7}
+    .f-col h4{font-weight:700;margin-bottom:.9rem;color:var(--primary)}
+    .f-col ul{list-style:none}
+    .f-col li{margin-bottom:.5rem}
+    .f-col a{color:var(--muted);text-decoration:none;font-size:.88rem;transition:color .3s}
+    .f-col a:hover{color:var(--primary)}
+    .f-bottom{text-align:center;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border);color:var(--muted);font-size:.82rem;max-width:1200px}
+    .wa{position:fixed;bottom:2rem;right:2rem;z-index:999;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 8px 25px rgba(37,211,102,.45);animation:bounce 2s ease-in-out infinite}
+    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    @media(max-width:768px){.hero{grid-template-columns:1fr;padding:6rem 1.5rem 3rem}.hero-img{display:none}.grid3,.test-grid{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr}.nav-links{display:none}}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo">🐦 João de Barro Pet</div>
+  <ul class="nav-links">
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#depoimentos">Clientes</a></li>
+    <li><a href="#contato" class="nav-cta">📍 Localização</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="glow-purple"></div>
+  <div class="hero-content">
+    <div class="badge">🏆 +30 anos de tradição em Valparaíso</div>
+    <h1>A tradição que seu pet <span class="highlight">merece e confia</span></h1>
+    <p>Mais de 30 anos cuidando dos animais de Valparaíso de Goiás com amor, experiência e responsabilidade. Banho, tosa e muito mais na Etapa D.</p>
+    <div class="btns">
+      <a href="#contato" class="btn-p">📍 Como Chegar</a>
+      <a href="#servicos" class="btn-s">Nossos serviços ↓</a>
+    </div>
+    <div class="stats">
+      <div><div class="stat-n">30+</div><div class="stat-l">Anos de tradição</div></div>
+      <div><div class="stat-n">10k+</div><div class="stat-l">Pets atendidos</div></div>
+      <div><div class="stat-n">4.6⭐</div><div class="stat-l">Google Reviews</div></div>
+    </div>
+  </div>
+  <div class="hero-img" style="position:relative">
+    <img src="https://images.unsplash.com/photo-1556227702-d1e4e7b5c232?w=600&q=80&auto=format&fit=crop" alt="Pet shop João de Barro">
+    <div class="heritage-badge"><div class="num">30+</div><div class="txt">Anos de<br>Tradição</div></div>
+  </div>
+</div>
+
+<section id="servicos">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-tag">✂️ Serviços</span>
+      <h2>Especialistas em banho e tosa</h2>
+      <p>Experiência de décadas para o melhor resultado</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="card-icon">✂️</div><h3>Tosa Artística</h3><p>Tosa modelada conforme o padrão da raça. Acabamento perfeito para cães de exposição ou família.</p><span class="price-tag">Consulte valores</span></div>
+      <div class="card"><div class="card-icon">🛁</div><h3>Banho Completo</h3><p>Shampoo especializado, condicionador, secagem e perfume. Seu pet saindo cheiroso e bonito.</p><span class="price-tag">A partir de R$ 35</span></div>
+      <div class="card"><div class="card-icon">💅</div><h3>Tosa Higiênica</h3><p>Limpeza da região íntima, patas e ouvidos. Conforto e higiene para seu animal.</p><span class="price-tag">A partir de R$ 25</span></div>
+      <div class="card"><div class="card-icon">🌟</div><h3>Pacote Completo</h3><p>Banho + tosa artística + hidratação + perfume + laço. O melhor para ocasiões especiais.</p><span class="price-tag">Preço especial</span></div>
+      <div class="card"><div class="card-icon">🍖</div><h3>Ração & Petiscos</h3><p>Linha de rações balanceadas e petiscos naturais para cães e gatos.</p><span class="price-tag">Melhor preço</span></div>
+      <div class="card"><div class="card-icon">🎀</div><h3>Acessórios</h3><p>Coleiras, guias, roupinhas e tudo para deixar seu pet estiloso e confortável.</p><span class="price-tag">Grande variedade</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" style="background:rgba(155,89,182,.03)">
+  <div class="container">
+    <div class="grid2">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=600&q=80&auto=format&fit=crop" alt="João de Barro - tradição">
+      </div>
+      <div class="about-text">
+        <span class="sec-tag">🏆 Nossa Tradição</span>
+        <h2>30 anos cuidando dos pets de Valparaíso</h2>
+        <p>O João de Barro Pet Shop é um dos estabelecimentos mais antigos e respeitados de Valparaíso de Goiás. Localizado na Etapa D, atendemos gerações de famílias e seus animais.</p>
+        <p>Nossa experiência nos permite identificar as necessidades específicas de cada raça e oferecer o tratamento mais adequado.</p>
+        <div class="feat-list">
+          <div class="feat"><div class="feat-dot">✅</div>Mais de 30 anos de experiência</div>
+          <div class="feat"><div class="feat-dot">✅</div>Especialistas em todas as raças</div>
+          <div class="feat"><div class="feat-dot">✅</div>Tratamento individualizado</div>
+          <div class="feat"><div class="feat-dot">✅</div>Referência em Valparaíso I – Etapa D</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-tag">💬 Depoimentos</span>
+      <h2>Décadas de clientes satisfeitos</h2>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="test-grid">
+      <div class="test-card"><div class="stars">★★★★★</div><p class="test-text">"Minha família vai lá há mais de 15 anos. Tradição e qualidade que não abre mão. Recomendo de olhos fechados!"</p><div class="test-author"><div class="av">F</div><div><div class="av-name">Fernando A.</div><div class="av-pet">🐕 Família de labradores</div></div></div></div>
+      <div class="test-card"><div class="stars">★★★★★</div><p class="test-text">"Ninguém tosqueia o meu poodle melhor que eles. Conhecem a raça, sabem o que fazem. Profissionalismo total!"</p><div class="test-author"><div class="av">L</div><div><div class="av-name">Lucia B.</div><div class="av-pet">🐩 Tutora de poodles</div></div></div></div>
+      <div class="test-card"><div class="stars">★★★★★</div><p class="test-text">"O banho mais bem feito que encontrei em Valparaíso. Meu dog fica feliz e nunca passou por maus tratos."</p><div class="test-author"><div class="av">D</div><div><div class="av-name">Diego C.</div><div class="av-pet">🐶 Tutor do Rex</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="container">
+    <div class="cta-box">
+      <h2>🐦 Venha nos visitar em Valparaíso!</h2>
+      <p>📍 Etapa D, nº 42 – Valparaíso I, Valparaíso de Goiás · Tradição de mais de 30 anos</p>
+      <a href="https://wa.me/5561900000000?text=Olá!%20Vi%20o%20site%20do%20João%20de%20Barro%20e%20quero%20agendar!" class="btn-w">📱 Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-grid">
+    <div class="f-brand">
+      <div class="logo">🐦 João de Barro Pet</div>
+      <p>Mais de 30 anos de tradição em banho, tosa e cuidados para pets em Valparaíso de Goiás.</p>
+    </div>
+    <div class="f-col">
+      <h4>Especialidades</h4>
+      <ul>
+        <li><a href="#">Tosa Artística</a></li>
+        <li><a href="#">Banho Completo</a></li>
+        <li><a href="#">Tosa Higiênica</a></li>
+        <li><a href="#">Pacote Especial</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Localização</h4>
+      <ul>
+        <li><a href="#">📍 Etapa D, nº 42 – Val. I</a></li>
+        <li><a href="#">Valparaíso de Goiás – GO</a></li>
+        <li><a href="#">🕐 Seg-Sáb: 8h–17h</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">© 2025 João de Barro Pet Shop · Valparaíso de Goiás · +30 anos de tradição</div>
+</footer>
+
+<a href="https://wa.me/5561900000000?text=Olá!" class="wa" title="WhatsApp">💬</a>
+</body>
+</html>
